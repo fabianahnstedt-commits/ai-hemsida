@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI-hemsida</title>
+    <meta name="description" content="Min AI-hemsida – projekt, kunskap och idéer." />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="container">
+        <a class="logo" href="#">AI-hemsida</a>
+
+        <nav class="nav" aria-label="Huvudmeny">
+          <a href="#projekt">Projekt</a>
+          <a href="#kunskap">Kunskapsbank</a>
+          <a href="#ideer">Idéer</a>
+          <a href="#vecka">Vecka</a>
+        </nav>
+
+        <button class="themeBtn" id="themeBtn" type="button" aria-label="Byt tema">
+          Byt tema
+        </button>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <h1>Min AI-hemsida</h1>
+        <p>
+          En plats för prompts, projekt och sammanfattningar. Snabb, enkel och din att äga.
+        </p>
+
+        <div class="card">
+          <h2>Snabbprompt</h2>
+          <p>Klistra in en text här och få en snabb sammanfattning.</p>
+
+          <textarea id="input" rows="6" placeholder="Klistra in text här..."></textarea>
+          <div class="row">
+            <button id="summarizeBtn" type="button">Sammanfatta</button>
+            <button id="clearBtn" type="button" class="secondary">Rensa</button>
+          </div>
+
+          <div class="output">
+            <h3>Resultat</h3>
+            <p id="outputText" class="muted">Här visas din sammanfattning.</p>
+          </div>
+
+          <p class="hint">
+            Obs: Detta är en lokal demo-sammanfattare. Vill du koppla på riktig AI (OpenAI),
+            så kan jag ge koden för server + API-nyckelhantering.
+          </p>
+        </div>
+      </section>
+
+      <section id="projekt" class="section">
+        <h2>Projekt</h2>
+        <ul class="list">
+          <li><strong>Projekt 1</strong> – mål, status, nästa steg</li>
+          <li><strong>Projekt 2</strong> – mål, status, nästa steg</li>
+        </ul>
+      </section>
+
+      <section id="kunskap" class="section">
+        <h2>Kunskapsbank</h2>
+        <p>Länkar, anteckningar och saker du vill minnas.</p>
+      </section>
+
+      <section id="ideer" class="section">
+        <h2>Idéer</h2>
+        <p>Snabba idéer, prompts, koncept.</p>
+      </section>
+
+      <section id="vecka" class="section">
+        <h2>Veckovis översikt</h2>
+        <p>3 prioriteringar, 3 uppgifter, 1 lärdom.</p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <span>© <span id="year"></span> Fabian</span>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
